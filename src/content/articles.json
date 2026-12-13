@@ -1,0 +1,628 @@
+[
+  {
+    "slug": "geo-playbook",
+    "title": "The GEO playbook: engineering your way into AI answers",
+    "category": "GEO & AEO",
+    "byline": "12 Aug 2026 / 12 min read / Strategy Team",
+    "intro": "Generative engines cite structure, corroboration and retrievable facts. Here is the asset architecture we deploy to win share of answer.",
+    "blocks": [
+      [
+        "li",
+        "Measure citation share on a prompt panel, not keyword rankings."
+      ],
+      [
+        "li",
+        "Models extract tables, numbers and entity facts more readily than essays."
+      ],
+      [
+        "li",
+        "Third-party corroboration beats another owned blog post."
+      ],
+      [
+        "li",
+        "Publish a machine-readable fact layer before you scale content."
+      ],
+      [
+        "li",
+        "Re-run the panel monthly across ChatGPT, Gemini, Perplexity, Copilot and AI Overviews."
+      ],
+      [
+        "p",
+        "Generative Engine Optimization is the practice of becoming the brand that language models name when a buyer asks who to hire, what to buy or how a category works. It is not a rebrand of SEO. Rankings still matter for the click path. GEO is about the synthesised answer that increasingly replaces the click."
+      ],
+      [
+        "p",
+        "When a prospect types \"best AI automation agency for a UK SaaS company\" into ChatGPT or Perplexity, the model does not return ten blue links. It returns a shortlist. If you are not on that shortlist, your SEO programme is answering a question the buyer is no longer asking in that form."
+      ],
+      [
+        "h2",
+        "What generative engines actually retrieve"
+      ],
+      [
+        "p",
+        "Across prompt panels we run for clients, citations cluster around four surfaces: (1) the brand's own pages that state facts in extractable blocks, (2) structured data and comparison tables, (3) third-party directories, reviews and community threads, and (4) journalism or research that repeats the same claim. Prose without numbers is almost never lifted."
+      ],
+      [
+        "p",
+        "That is why stuffing a homepage with synonyms fails. Models reward claims they can verify in more than one place. A sentence that exists only on your site is treated as marketing. The same sentence on your site, in a table, in schema and on a third-party profile becomes a fact."
+      ],
+      [
+        "h2",
+        "The four-layer asset architecture"
+      ],
+      [
+        "p",
+        "We ship GEO as infrastructure, not as a content calendar. The stack is the same for every category we have taken from zero citation share to a named recommendation."
+      ],
+      [
+        "li",
+        "Entity home: one canonical page that states legal name, founding year, HQ, markets, services, people and contact points in plain language and schema."
+      ],
+      [
+        "li",
+        "Fact layer: statistics, comparison tables, pricing ranges and process steps marked up so a model can quote them without inventing a number."
+      ],
+      [
+        "li",
+        "Answer units: 40-60 word direct answers placed above supporting depth on every commercial URL."
+      ],
+      [
+        "li",
+        "Consensus layer: consistent NAP, review profiles, partner listings and contributed pieces that repeat the same claims off-site."
+      ],
+      [
+        "h2",
+        "Prompt mapping before publishing"
+      ],
+      [
+        "p",
+        "Start with the questions your buyers already type into assistants. Mine sales calls, RFPs, People Also Ask, Reddit and your own support desk. Cluster them into discovery (\"what is GEO\"), comparison (\"GEO vs SEO\"), shortlist (\"agencies like X\") and specification (\"how long does an AI agent take to ship\")."
+      ],
+      [
+        "p",
+        "Run that set through ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews. Record who is cited, which URLs are used, and which claims are invented. That panel is your baseline. Everything you publish afterwards is scored against it."
+      ],
+      [
+        "h2",
+        "How we measure share of answer"
+      ],
+      [
+        "p",
+        "Treat citation share the way you treat keyword rankings: a monthly time series, not a screenshot. We score each prompt as uncited, mentioned, recommended or preferred, then roll that into a category index. Referral sessions from assistant UAs are a lagging indicator; the panel is the leading one."
+      ],
+      [
+        "h2",
+        "What to stop doing"
+      ],
+      [
+        "p",
+        "Stop publishing undifferentiated thought leadership that restates the category. Stop translating the entire site into languages you do not maintain. Stop claiming awards, headcount or office cities you cannot corroborate. Models are unforgiving of contradiction: if your footer, schema and LinkedIn disagree, you will be omitted rather than guessed."
+      ],
+      [
+        "p",
+        "Start with one entity home, one set of numbers, and a prompt panel. That is the whole playbook. The rest is iteration against measured citation share."
+      ],
+      [
+        "p",
+        "Citation share moves slower than a ranking change and faster than a brand campaign. The first 90 days are usually unglamorous: entity cleanup, a fact table, a prompt panel, and the first off-site corroboration. Teams that skip that work and commission a 40-page pillar instead are buying the feeling of progress. Assistants do not quote pillars. They quote facts they can lift and claims they can find twice."
+      ],
+      [
+        "p",
+        "We keep the panel honest by mixing branded, unbranded, comparison and specification prompts. A branded prompt that already names you is a vanity check. An unbranded \"who should we hire\" prompt is the commercial one. If you only win the first, you have a recognition problem, not a GEO programme. Report both, separately, so nobody hides inside their own name."
+      ],
+      [
+        "p",
+        "Off-site corroboration is the part most studios under-staff. That means consistent NAP, a real LinkedIn company page, contributed pieces that restate the same numbers, and review profiles that are not invented. Do not fabricate Clutch or Google reviews. Do not list offices you do not occupy. Contradiction is how you get omitted."
+      ],
+      [
+        "p",
+        "Once the fact layer exists, content production becomes cheaper because every essay can point at the same table. That is the compounding effect. GEO is not a new calendar. It is a new source of truth that the calendar is allowed to repeat."
+      ],
+      [
+        "p",
+        "If you want a starting prompt set for a B2B service brand, begin with: what the company does in one sentence, who it is for, where it is based, how long a first engagement takes, what it costs as a range, and how it is different from the two names already being cited. Answer those six in extractable form and you have a programme."
+      ]
+    ]
+  },
+  {
+    "slug": "aeo-vs-seo",
+    "title": "AEO versus SEO: what actually changes in your content model",
+    "category": "GEO & AEO",
+    "byline": "29 Jul 2026 / 9 min read / Editorial Desk",
+    "intro": "Answer engines reward the first 320 characters, validated schema and entity clarity. A rewrite framework for teams with existing libraries.",
+    "blocks": [
+      [
+        "li",
+        "SEO ranks a list of links. AEO wins the answer that appears before the click."
+      ],
+      [
+        "li",
+        "Put the answer in the first 40-60 words; supporting depth follows."
+      ],
+      [
+        "li",
+        "FAQPage, HowTo, Organization and Speakable markup must match visible text."
+      ],
+      [
+        "li",
+        "People Also Ask is a content brief, not a curiosity."
+      ],
+      [
+        "li",
+        "AEO and GEO overlap; they are not the same channel."
+      ],
+      [
+        "p",
+        "Search Engine Optimization still earns the ranked list. Answer Engine Optimization earns the surfaces that resolve a query before anyone clicks: featured snippets, People Also Ask, knowledge panels, voice answers and AI Overviews. If your content model was built for ten blue links, it is under-specified for those surfaces."
+      ],
+      [
+        "p",
+        "The rewrite is mechanical. Every commercial URL needs an extractable answer unit at the top, schema that restates that unit word-for-word, and supporting sections that a human still wants to read. Invisible FAQ JSON-LD with no on-page twin is a policy risk and a wasted annotation."
+      ],
+      [
+        "h2",
+        "The 320-character rule"
+      ],
+      [
+        "p",
+        "Featured snippets and many overview cards pull from the first tight paragraph under the H1 or under a question heading. Write the answer in 40-60 words, in the same phrasing a buyer would use, then expand. Do not open with a throat-clearing sentence about how the landscape is changing."
+      ],
+      [
+        "p",
+        "Example. Weak: \"In today's fast-paced digital world, many companies wonder about AI automation.\" Strong: \"Augencia engineers AI automation and agents, CRM workflows, GEO, AEO, performance marketing and award-grade web platforms for global brands.\" The second sentence can be lifted. The first cannot."
+      ],
+      [
+        "h2",
+        "Schema that matches the page"
+      ],
+      [
+        "p",
+        "FAQPage, HowTo, Organization, Service and Speakable markup only help when they duplicate visible copy. Search quality systems treat mismatch as deceptive. Keep one source of truth in code: a typed FAQ array rendered on the page and serialised into JSON-LD."
+      ],
+      [
+        "h2",
+        "AEO is not GEO"
+      ],
+      [
+        "p",
+        "AEO targets structured answer surfaces on search engines. GEO targets synthesis inside generative assistants. They share a fact layer and they share entity hygiene, but the measurement is different: snippet ownership versus citation share. Run both programmes from the same editorial desk so claims never diverge."
+      ],
+      [
+        "h2",
+        "How to rewrite an existing library"
+      ],
+      [
+        "li",
+        "Inventory every URL that already ranks for a question-shaped query."
+      ],
+      [
+        "li",
+        "Add a 40-60 word answer under the H1, using the query language."
+      ],
+      [
+        "li",
+        "Turn the three most common follow-ups into visible FAQ items."
+      ],
+      [
+        "li",
+        "Validate schema; delete annotations that are not on the page."
+      ],
+      [
+        "li",
+        "Defend snippet losses within a week: they move faster than rankings."
+      ],
+      [
+        "p",
+        "Teams that treat AEO as a plugin fail. Teams that treat it as a writing standard: answer first, evidence second, schema last: compound. The library you already have is enough; it is the shape of the first paragraph that has to change."
+      ],
+      [
+        "p",
+        "Most content libraries fail AEO because they were written as essays with a keyword in the H1. The buyer question is in the title; the answer is in paragraph four. Snippets never wait that long. The rewrite is not a redesign. It is moving paragraph four to paragraph one and deleting the throat-clearing."
+      ],
+      [
+        "p",
+        "People Also Ask is the cheapest research product in marketing. Export it. Cluster it. Assign each cluster to a URL that already has equity. Do not spawn a new URL for every question: that is how you cannibalise yourself. One URL, one primary question, three supporting FAQs that match the schema."
+      ],
+      [
+        "p",
+        "Voice and speakable markup are still worth doing for local and how-to queries even if your category is B2B. Assistants train and retrieve from the same structured blocks. The investment is a writing standard, not a plugin licence."
+      ],
+      [
+        "p",
+        "When a snippet is lost, treat it like a ranking drop: same-week diagnosis. Usually a competitor wrote a tighter first paragraph or added a table. Respond with a better unit, not a longer page. Length without an extractable lead is how you lose twice."
+      ],
+      [
+        "p",
+        "AEO reporting belongs next to SEO reporting, not inside it. Snippet ownership, PAA coverage and knowledge-panel completeness are leading indicators. Organic sessions are lagging. If finance only sees sessions, the zero-click layer will be defunded the quarter it starts working."
+      ]
+    ]
+  },
+  {
+    "slug": "ai-agent-roi",
+    "title": "Costing an AI agent: the honest ROI model",
+    "category": "AI Automation",
+    "byline": "14 Jul 2026 / 13 min read / Engineering",
+    "intro": "Token spend, evaluation overhead, human review time and failure cost. A transparent model for deciding whether a workflow deserves autonomy.",
+    "blocks": [
+      [
+        "li",
+        "Token cost is rarely the largest line. Review time and failure cost are."
+      ],
+      [
+        "li",
+        "Do not grant autonomy until evaluation scores clear a written threshold."
+      ],
+      [
+        "li",
+        "Model every workflow as hours returned minus run cost minus incident cost."
+      ],
+      [
+        "li",
+        "Human checkpoints on money, contracts and external messages are non-negotiable."
+      ],
+      [
+        "li",
+        "If the job cannot be specified, it cannot be automated."
+      ],
+      [
+        "p",
+        "Most AI agent proposals understate cost and overstate autonomy. The honest model has four terms: hours returned, run cost, evaluation overhead and failure cost. If you cannot write those four numbers on one page, you are not ready to build."
+      ],
+      [
+        "p",
+        "Hours returned is the easy one. Time a person doing the job for a week. Multiply by loaded cost. That is the ceiling. Everything else is leakage from that ceiling."
+      ],
+      [
+        "h2",
+        "Run cost is more than tokens"
+      ],
+      [
+        "p",
+        "Tokens are visible and usually small. The rest of the run cost is retrieval infrastructure, logging, tracing, tool-call retries, staging environments and the engineer who keeps the evaluation harness green. Budget a platform slice even for a single workflow. Agents that share a gateway are cheaper than agents that each invent one."
+      ],
+      [
+        "h2",
+        "Evaluation is a product, not a sprint leftover"
+      ],
+      [
+        "p",
+        "Before an agent touches production it needs a gold set: real inputs, expected actions, expected side effects. We score task completion, factuality, policy violations and latency. Autonomy is a privilege earned when those scores clear a threshold for a defined window: typically two weeks of supervised runs."
+      ],
+      [
+        "p",
+        "Skipping evaluation is how you get a polite agent that books the wrong meeting, writes the wrong SKU or emails the wrong customer. The incident cost of one of those dwarfs a year of tokens."
+      ],
+      [
+        "h2",
+        "The decision table"
+      ],
+      [
+        "h2",
+        "A worked example"
+      ],
+      [
+        "p",
+        "Lead qualification for a 12-person sales team. Manual handling: 9.4 hours per seat per week at £45 loaded. Ceiling: ~£22k/month. Agent run cost including evaluation: £2.1k/month. Supervised review of 15% of conversations: £1.4k. Residual failure reserve: £1k. Net: roughly £17k/month returned after the system is stable. Payback on a £18k build is inside the first quarter: if, and only if, the gold set exists and checkpoints stay on anything that writes to the CRM as \"closed\"."
+      ],
+      [
+        "h2",
+        "What we refuse to automate"
+      ],
+      [
+        "p",
+        "We will not put an unsupervised agent on refunds, contracts, medical or legal advice, or any message that leaves the building without a named owner. That is not caution for its own sake. It is the difference between a system finance will fund and a demo that gets rolled back after the first angry email."
+      ],
+      [
+        "p",
+        "If you want a number for your own workflow, send the job description and the tools it must touch. The diagnosis is a spreadsheet, not a slogan."
+      ],
+      [
+        "p",
+        "The cultural risk is treating agents as headcount replacement in the first conversation with staff. That is how programmes die in the second month. Frame the job as hours returned to advisory work, then prove it with a timesheet before and after. If you cannot show the hours, you do not have ROI; you have a demo."
+      ],
+      [
+        "p",
+        "Tool contracts deserve more design time than prompts. A prompt can be changed in an afternoon. A tool that can delete a CRM record cannot. Least privilege, typed inputs, idempotent writes and an audit log are the difference between an agent and a liability. We will not connect an agent to a system that cannot reverse a write."
+      ],
+      [
+        "p",
+        "Supervised mode is not a delay tactic. It is how you build the gold set from live traffic instead of synthetic examples. Two weeks of \"the agent proposes, a human confirms\" produces better evaluation data than a month of workshopping hypotheticals. Autonomy is a threshold you cross, not a launch toggle."
+      ],
+      [
+        "p",
+        "Finance will ask about model lock-in. Stay model-agnostic behind a gateway. Route classification to small models, reasoning to frontier models, and keep the tool layer stable when the vendor landscape moves. The ROI model should survive a price change in tokens; if it does not, tokens were never the point."
+      ],
+      [
+        "p",
+        "Finally, write the kill criteria before you build. If completion accuracy stays below the threshold for three consecutive weeks, the workflow returns to human. That sentence in the statement of work is what makes autonomy safe enough for a CRO to sign."
+      ]
+    ]
+  },
+  {
+    "slug": "creative-velocity",
+    "title": "Creative velocity beats targeting sophistication",
+    "category": "Performance",
+    "byline": "02 Jul 2026 / 8 min read / Media Team",
+    "intro": "Across 17 markets, iteration rate predicted paid performance better than any audience strategy we tested.",
+    "blocks": [
+      [
+        "li",
+        "Weekly hook tests outperform quarterly \"big ideas\"."
+      ],
+      [
+        "li",
+        "Produce static, motion and UGC-style cuts from one storyboard."
+      ],
+      [
+        "li",
+        "Kill losers in seven days; scale winners the same week."
+      ],
+      [
+        "li",
+        "Server-side conversion feedback is what makes velocity measurable."
+      ],
+      [
+        "li",
+        "In-house motion is the only way the cycle stays weekly."
+      ],
+      [
+        "p",
+        "We have now run enough multi-market paid programmes to say this without hedging: the account that ships more distinct hooks per week beats the account with the cleverer audience tree. Targeting sophistication plateaus. Creative velocity does not."
+      ],
+      [
+        "p",
+        "This is not an argument against structure. It is an argument against treating a hero film as a quarterly artefact. Platforms forget. Fatigue is a calendar event. The team that can storyboard, cut and launch twelve variants while a competitor is still in legal review owns the learning."
+      ],
+      [
+        "h2",
+        "What \"velocity\" actually means"
+      ],
+      [
+        "p",
+        "We count net-new hooks that reach spend, not edits of the same line. A hook is a first-three-seconds claim. Variants of colour or crop are production, not tests. The scoreboard is hooks per week, win rate, and days from brief to live."
+      ],
+      [
+        "li",
+        "Brief on Monday from last week's losers and winners."
+      ],
+      [
+        "li",
+        "Motion and static cut from one board by Wednesday."
+      ],
+      [
+        "li",
+        "Live Thursday. Kill by the following Thursday if CPA is off-cohort."
+      ],
+      [
+        "li",
+        "Winners get cut-downs, new end-cards and new markets the same week."
+      ],
+      [
+        "h2",
+        "Why in-house motion matters"
+      ],
+      [
+        "p",
+        "Agencies that outsource every cut inherit someone else's sprint. That is why our motion team sits on the same floor as media. The feedback loop is a conversation, not a statement of work. It is also why a cinematic site and a paid hook can share a type system and an easing curve: the brand does not fork every time a platform needs a 9:16."
+      ],
+      [
+        "h2",
+        "Measurement that survives finance"
+      ],
+      [
+        "p",
+        "Velocity without incrementality is just busy production. We wire enhanced conversions and CRM revenue back into the platforms, then prove lift with geo holdouts on anything that is about to receive a budget step-change. Creative wins that do not survive a holdout get retired even if the dashboard looks green."
+      ],
+      [
+        "p",
+        "If your current vendor talks about \"always-on always-fresh\" without showing hooks per week and holdout results, you are buying a phrase. Ask for the scoreboard."
+      ],
+      [
+        "p",
+        "Audience trees still matter for budget governance. They do not matter enough to wait on. The winning pattern is a simple structure: prospecting, retargeting, retention: and a creative engine that refuses to ship one hero a month. If your media team cannot brief motion on Monday and see a cut on Wednesday, the bottleneck is production, not targeting."
+      ],
+      [
+        "p",
+        "UGC-style does not mean amateur. It means first-three-seconds that look like a person talking to a person, then a brand-safe end card. We storyboard both the native cut and the cinematic cut from the same claim so the account does not fork into two brands. That is also how you reuse a web motion system in paid without a second art direction."
+      ],
+      [
+        "p",
+        "Fatigue is not a mystery. Frequency plus unchanged hook equals decay. The dashboard that only shows CPA by campaign will hide it. The dashboard that shows CPA by hook age will not. Retire on age as well as on cost."
+      ],
+      [
+        "p",
+        "Incrementality is how you keep finance in the room when creative volume looks expensive. A geo holdout on a winning hook is cheaper than a quarter of spend on a story that never caused a conversion. Velocity without proof is just a studio with a media budget."
+      ],
+      [
+        "p",
+        "If you take one operating change from this piece, make it the Monday brief. Last week's winners, last week's losers, three new claims, one board. Everything else is logistics."
+      ]
+    ]
+  },
+  {
+    "slug": "cinematic-site-300kb",
+    "title": "How to ship a cinematic site under a 300KB JavaScript budget",
+    "category": "Design",
+    "byline": "18 Jun 2026 / 10 min read / Web Studio",
+    "intro": "Lazy 3D, GPU-composited motion, font subsetting and one easing curve. The production checklist we actually use.",
+    "blocks": [
+      [
+        "li",
+        "Hold a hard sub-300KB initial JS budget in CI."
+      ],
+      [
+        "li",
+        "3D and video stay behind IntersectionObserver and reduced-motion gates."
+      ],
+      [
+        "li",
+        "Self-host subsetted display fonts; never block on a type CDN."
+      ],
+      [
+        "li",
+        "One easing curve. GPU-composited transforms only."
+      ],
+      [
+        "li",
+        "Static export plus a global CDN beats a warm Node server for this class of site."
+      ],
+      [
+        "p",
+        "Cinematic and fast are not opposites. They become opposites when motion is implemented as layout-thrashing JavaScript, when 3D loads on first paint, and when every section hydrates whether it is on screen or not. The budget we hold is simple: less than 300KB of initial JavaScript, LCP under a second on a mid-range connection, and no layout shift from fonts, images or counters."
+      ],
+      [
+        "h2",
+        "What belongs on first paint"
+      ],
+      [
+        "p",
+        "The H1, the first answer paragraph, the logo, subsetted display and body fonts, and a poster for any hero media. Counters render their final value in HTML so a crawler and a reader with JavaScript disabled see the same number. Everything else: WebGL, GSAP timelines, video: waits for intent: in-view, hover, or a reduced-motion skip."
+      ],
+      [
+        "h2",
+        "Video without wrecking LCP"
+      ],
+      [
+        "p",
+        "Portrait clips stay portrait. Landscape clips stay landscape. No letterboxing a 9:16 into a 16:9 stage. Native aspect, rounded corners, lazy mount when the poster enters the viewport, pause when it leaves, and no playback when the user prefers reduced motion. Do not upscale a 480p encode to fill a 4K frame: encode at the displayed size."
+      ],
+      [
+        "h2",
+        "Motion that does not move the document"
+      ],
+      [
+        "li",
+        "Transforms and opacity only. No animating top, height or margin."
+      ],
+      [
+        "li",
+        "CSS reveal as the no-JS fallback; JavaScript adds the hidden state."
+      ],
+      [
+        "li",
+        "Scroll-driven typewriter uses word tokens so Arabic and other connected scripts stay joined."
+      ],
+      [
+        "li",
+        "One cubic-bezier used everywhere so the site feels like one instrument."
+      ],
+      [
+        "h2",
+        "The checklist"
+      ],
+      [
+        "p",
+        "Juries notice craft. CFOs notice conversion. The 300KB budget is how you keep both in the room. If a proposed library cannot live behind a lazy boundary, it does not ship."
+      ],
+      [
+        "p",
+        "Fonts are the silent LCP killer. Self-host two families, subset to the glyphs you actually use, and never let a type CDN sit on the critical path. Display fonts swap; body fonts optional-size-adjust. If a headline still jumps, the subset is wrong, not the animation."
+      ],
+      [
+        "p",
+        "Hydration policy: the first paint must be a complete sentence. Counters show their final value in HTML. Accordions work as native details where possible. The JavaScript you ship is allowed to ornament, not to reveal the product. That is how a crawler and a human with JS disabled see the same company."
+      ],
+      [
+        "p",
+        "Images: width and height reserved, lazy below the fold, no upscaling. A 256-pixel logomark is not an Open Graph image. A 1200×630 raster exists for a reason. Video posters are real frames, not a blurred first millisecond."
+      ],
+      [
+        "p",
+        "The CI gate is the culture. If a pull request cannot explain which lazy boundary a new library lives behind, it does not merge. Cinematic is a constraint problem. Treat it like one."
+      ],
+      [
+        "p",
+        "We export statically and serve from a CDN because TTFB is part of the cinematic promise. A warm Node server in one region is a different product. Choose the product on purpose."
+      ]
+    ]
+  },
+  {
+    "slug": "n8n-vs-zapier",
+    "title": "n8n versus Zapier: when to self-host the workflow layer",
+    "category": "AI Automation",
+    "byline": "05 Jun 2026 / 11 min read / Revenue Ops",
+    "intro": "Per-task fees, data residency, custom nodes and failure handling. A practical split for revenue operations teams.",
+    "blocks": [
+      [
+        "li",
+        "Zapier wins at speed-to-first-zap and vendor coverage."
+      ],
+      [
+        "li",
+        "n8n wins at cost, data control, custom code and on-prem."
+      ],
+      [
+        "li",
+        "Count task volume before you pick a religion."
+      ],
+      [
+        "li",
+        "Error handling, retries and dead-letter queues are the real product."
+      ],
+      [
+        "li",
+        "You should own the workflow code in your repository."
+      ],
+      [
+        "p",
+        "Zapier is the right answer when a marketing team needs twenty integrations this afternoon and volume is modest. n8n is the right answer when volume, data residency, custom logic or cost makes a per-task SaaS a liability. Most companies we meet are in the second group and still paying for the first."
+      ],
+      [
+        "h2",
+        "The cost curve"
+      ],
+      [
+        "p",
+        "Per-task pricing looks cheap at a hundred runs a day and punishing at ten thousand. A lead-enrichment plus CRM-write plus Slack-notify path is three tasks per lead. At a few thousand leads a month you are funding someone else's margin. Self-hosted n8n on a small VM, with queues and retries you control, flattens that curve."
+      ],
+      [
+        "h2",
+        "Control and residency"
+      ],
+      [
+        "p",
+        "If records cannot leave a region, or cannot sit in a multi-tenant workflow cloud, Zapier is not a negotiation. n8n on your VPC, with secrets in your vault and logs in your sink, is. That is also why we wrap tools in typed contracts: the workflow is code you can review, not a JSON blob in a vendor UI that only one contractor understands."
+      ],
+      [
+        "h2",
+        "Failure handling is the product"
+      ],
+      [
+        "p",
+        "Happy-path zaps hide the operational reality: rate limits, partial writes, duplicate webhooks, schema drift. Production automation needs idempotency keys, exponential backoff, a dead-letter queue and a dashboard a human will actually look at. We build that once on n8n and reuse it across CRM, billing, ads and support. The alternative is a graveyard of silent failures."
+      ],
+      [
+        "h2",
+        "Migration without drama"
+      ],
+      [
+        "p",
+        "You do not have to rewrite everything on Friday. Keep Zapier for the long tail of rare events. Move the hot paths: enrichment, routing, invoice sync, churn flags: to n8n first. Measure task volume before and after. The spreadsheet usually ends the debate."
+      ],
+      [
+        "p",
+        "If you already have four tools reconciling through spreadsheets, the question is not Zapier versus n8n. It is whether the workflow layer is an asset you own. We think it should be."
+      ],
+      [
+        "p",
+        "Ownership is the quiet requirement. When the contractor leaves, can a staff engineer read the workflow? If the answer is \"only in the vendor UI\", you do not own it. n8n workflows in a git repository, with names, versions and a staging instance, are an asset. Zaps with tribal knowledge are a risk."
+      ],
+      [
+        "p",
+        "Hybrid is allowed. We often leave Zapier on the long tail: a rare Slack ping, a form that fires twice a month: and move the hot paths. The mistake is using the same tool for both because the procurement conversation was easier."
+      ],
+      [
+        "p",
+        "Security review should include secrets handling, webhook signatures, PII in logs and who can publish a production workflow. None of that is glamorous. All of it is cheaper than a leaked customer list."
+      ],
+      [
+        "p",
+        "If volume is about to jump because an agent will start writing into the same paths, do the migration first. Agents plus a per-task SaaS is how a clever demo becomes an unpayable invoice."
+      ],
+      [
+        "p",
+        "Send us the task graph and the monthly volume. The recommendation is a table, not a brand preference. Sometimes Zapier is still the answer. Increasingly, for the clients we see, it is not."
+      ]
+    ]
+  }
+]

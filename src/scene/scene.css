@@ -1,0 +1,197 @@
+.environment {
+  --size: min(47.5vw, 76svh);
+  --center: 73.65%;
+  --level: 49.25%;
+  position: sticky;
+  top: 0;
+  overflow: clip;
+  pointer-events: none;
+  width: 100%;
+  height: var(--screen);
+  margin-bottom: calc(-1 * var(--screen));
+  background: #020308;
+  z-index: -1;
+}
+.terrain,
+.sky,
+.focus,
+.glint,
+.vapor,
+.mesh,
+.field,
+.spark {
+  position: absolute;
+}
+.terrain {
+  width: 148%;
+  height: 80%;
+  bottom: 0;
+  left: var(--center);
+  translate: -50% 0;
+  background: url('/images/horizon.webp') center / 100% 100% no-repeat;
+  mask-image: linear-gradient(90deg, transparent, #0002 25%, #000e 46%, #000 65%, transparent);
+  mix-blend-mode: screen;
+  opacity: 0.85;
+}
+.focus,
+.sky {
+  left: var(--center);
+  top: var(--level);
+  translate: -50% -50%;
+  width: var(--size);
+  aspect-ratio: 1;
+}
+.sky {
+  width: calc(var(--size) * 1.9);
+  background: radial-gradient(ellipse closest-side at 55% 51%, #1624756e, transparent);
+  mix-blend-mode: screen;
+}
+.vapor {
+  inset: 0;
+  background: url('/images/air.webp') center / 100% 100%;
+}
+.glint {
+  inset: 0;
+  background:
+    radial-gradient(ellipse 37% 23% at 54% 63%, #1b58fa4a, transparent),
+    radial-gradient(ellipse 21% 25% at 71% 45%, #5020d357, transparent);
+}
+.focus-arrival,
+.rig,
+.rig picture,
+.rig img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.rig picture,
+.mesh {
+  transition: opacity 0.34s;
+}
+.environment:not(.lit) .rig img {
+  transform-origin: center;
+}
+.mesh {
+  width: 150%;
+  height: 150%;
+  left: -25%;
+  top: -25%;
+  opacity: 0;
+}
+.lit .mesh {
+  opacity: 1;
+}
+.lit .rig picture {
+  opacity: 0;
+}
+.field {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.spark {
+  width: 14%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  mix-blend-mode: screen;
+  background: radial-gradient(circle, #fff, #b9ddff 3%, #5484ff80 11%, #3e44ff29 30%, transparent 68%);
+  animation: glints 6s ease-in-out infinite;
+}
+.spark::after {
+  content: '';
+  position: absolute;
+  inset: 48.5% -62%;
+  background: linear-gradient(90deg, transparent, #788cff48, #fff, #788cff48, transparent);
+  filter: blur(1px);
+}
+.spark-one {
+  top: 35%;
+  left: 38%;
+}
+.spark-two {
+  top: 47%;
+  left: 72%;
+  animation-delay: -3s;
+  width: 12%;
+}
+@keyframes glints {
+  0%,
+  25%,
+  100% {
+    opacity: 0;
+    scale: 0.4;
+  }
+  42% {
+    opacity: 0.9;
+    scale: 1.1;
+  }
+  75% {
+    opacity: 0.08;
+    scale: 0.8;
+  }
+}
+.environment::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, #030409 0%, #03040952 9%, transparent 19%),
+    linear-gradient(90deg, #030409 1%, #03040999 20%, transparent 53%),
+    linear-gradient(to bottom, #0304099c, transparent 16%);
+}
+@media (min-aspect-ratio: 2/1) {
+  .environment {
+    --level: 51%;
+    --center: 72%;
+  }
+}
+@media (max-width: 1180px) {
+  .environment {
+    --size: min(50vw, 75svh);
+    --center: 74.5%;
+  }
+}
+@media (min-width: 761px) and (max-aspect-ratio: 1/1) {
+  .environment {
+    --size: 51vw;
+    --level: 45%;
+  }
+  .terrain {
+    height: 65%;
+    bottom: 13%;
+    mask-image: radial-gradient(ellipse 55% 26% at 50% 75%, black, transparent);
+  }
+}
+@media (max-width: 760px) {
+  .environment {
+    --size: calc(var(--art) * 1.065);
+    --center: 50%;
+    --level: calc(var(--nav-height) - 4px + var(--art) * 0.5);
+  }
+  .sky {
+    width: calc(var(--size) * 2.25);
+  }
+  .terrain {
+    width: calc(var(--size) * 4);
+    height: calc(var(--size) * 1.6);
+    top: calc(var(--level) - var(--size) * 0.8);
+    bottom: auto;
+    background-image: url('/images/horizon-sm.webp');
+    opacity: 0.6;
+  }
+  .environment::after {
+    background: linear-gradient(
+      to bottom,
+      #030409b3,
+      transparent 14%,
+      transparent calc(var(--level) + var(--size) * 0.35),
+      #030409 calc(var(--level) + var(--size) * 0.74),
+      #030409ce
+    );
+  }
+}
+html[data-still] .environment:not(.closing-scene) {
+  position: absolute;
+  margin-bottom: 0;
+}

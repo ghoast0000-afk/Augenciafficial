@@ -1,0 +1,29 @@
+[build]
+  command = "node scripts/prerender.mjs"
+  publish = "dist"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[redirects]]
+  from = "/blog/motion-budget/"
+  to = "/blog/cinematic-site-300kb/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/crm-migration/"
+  to = "/services/crm-implementation/"
+  status = 301

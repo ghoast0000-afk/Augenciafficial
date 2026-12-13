@@ -1,0 +1,1256 @@
+{
+  "ai": {
+    "title": "AI Automation",
+    "group": "AI & Agents",
+    "headline": "We turn manual operations into autonomous revenue systems.",
+    "intro": "Augencia designs, trains and deploys production-grade AI systems on top of your existing stack. Lead qualification, proposal drafting, reporting, support triage and pipeline hygiene run continuously: auditable, governed and measured against pipeline value, not vanity usage.",
+    "scope": [
+      [
+        "Opportunity Audit",
+        "We map every repetitive workflow across sales, marketing and delivery, then rank each one by hours recovered and revenue exposed."
+      ],
+      [
+        "Model & Prompt Architecture",
+        "Task-specific model routing, retrieval over your own knowledge base, evaluation sets and guardrails against hallucinated output."
+      ],
+      [
+        "System Integration",
+        "Bi-directional syncs with CRM, billing, data warehouse and support desk through versioned APIs and webhook contracts."
+      ],
+      [
+        "Governance Layer",
+        "Human-approval gates, full audit logging, PII redaction and cost dashboards per workflow."
+      ]
+    ],
+    "process": [
+      [
+        "Discovery",
+        "Two-week workflow forensics across teams, tools and data sources."
+      ],
+      [
+        "Blueprint",
+        "Automation map, model selection, risk register and projected ROI model."
+      ],
+      [
+        "Build",
+        "Iterative sprints with staging environments and weekly demo checkpoints."
+      ],
+      [
+        "Scale",
+        "Monitoring, retraining cadence and quarterly expansion into adjacent workflows."
+      ]
+    ],
+    "faq": [
+      [
+        "Do we need clean data before starting?",
+        "No. The first sprint includes a normalisation layer that reconciles duplicate records and inconsistent fields before any model touches production data."
+      ],
+      [
+        "Which models do you deploy?",
+        "We stay model-agnostic and route each task to the best fit: frontier models for reasoning, small fine-tuned models for classification, all behind one internal gateway."
+      ]
+    ],
+    "related": [
+      "ai-lead-generation",
+      "ai-chatbot-development",
+      "ai-agent-development"
+    ]
+  },
+  "ai-lead-generation": {
+    "title": "Autonomous AI Lead Generation",
+    "group": "AI & Agents",
+    "headline": "A prospecting engine that never stops reading the market.",
+    "intro": "We build autonomous acquisition systems that monitor hiring signals, funding rounds, tech-stack changes and intent data, then write, sequence and personalise outreach across email and LinkedIn: with deliverability engineering that keeps domains healthy.",
+    "scope": [
+      [
+        "Signal Graph",
+        "Continuous ingestion of firmographic, technographic and intent signals into a scored account list."
+      ],
+      [
+        "Message Engine",
+        "Per-persona angles generated from live research, never templated spray-and-pray copy."
+      ],
+      [
+        "Deliverability Stack",
+        "Dedicated domains, SPF/DKIM/DMARC, warm-up schedules and inbox rotation monitoring."
+      ],
+      [
+        "Meeting Routing",
+        "Instant qualification, calendar booking and CRM handoff with full conversation context."
+      ]
+    ],
+    "process": [
+      [
+        "ICP Modelling",
+        "Reverse-engineer closed-won data into a scored ideal-customer profile."
+      ],
+      [
+        "Infrastructure",
+        "Domain, mailbox and CRM plumbing configured before a single send."
+      ],
+      [
+        "Launch",
+        "Multi-channel sequences with weekly angle testing and live dashboards."
+      ],
+      [
+        "Optimise",
+        "Winning angles reinforced, dead segments retired, list continuously refreshed."
+      ]
+    ],
+    "faq": [
+      [
+        "Is this compliant with GDPR?",
+        "Yes. Business-to-business outreach runs on legitimate-interest grounds with documented opt-out handling, suppression lists and regional sending rules."
+      ],
+      [
+        "How quickly do meetings appear?",
+        "Infrastructure warm-up takes 14 to 21 days; the first qualified conversations typically land in weeks four to six."
+      ]
+    ],
+    "related": [
+      "ai",
+      "ai-chatbot-development",
+      "ai-agent-development"
+    ]
+  },
+  "ai-chatbot-development": {
+    "title": "Enterprise Conversational AI",
+    "group": "AI & Agents",
+    "headline": "Assistants that answer from your truth, not the internet's.",
+    "intro": "We ship retrieval-grounded assistants for websites, WhatsApp and in-product support. Every answer is traced to a source document, every escalation carries full transcript context, and every conversation is scored for resolution quality.",
+    "scope": [
+      [
+        "Knowledge Pipeline",
+        "Documents, tickets and product data chunked, embedded and refreshed on a schedule."
+      ],
+      [
+        "Conversation Design",
+        "Tone system, refusal rules, multilingual handling and qualification branching."
+      ],
+      [
+        "Omnichannel Deployment",
+        "Web widget, WhatsApp Business API, Slack and in-app SDK from one brain."
+      ],
+      [
+        "Quality Loop",
+        "Weekly transcript review, hallucination flagging and answer-coverage reporting."
+      ]
+    ],
+    "process": [
+      [
+        "Corpus Audit",
+        "We assess what your documentation can and cannot answer today."
+      ],
+      [
+        "Grounding",
+        "Retrieval index built, evaluated against a gold question set."
+      ],
+      [
+        "Pilot",
+        "Shadow mode on live traffic before customer exposure."
+      ],
+      [
+        "Rollout",
+        "Channel-by-channel launch with escalation SLAs and monitoring."
+      ]
+    ],
+    "faq": [
+      [
+        "What stops it from inventing answers?",
+        "Strict retrieval grounding, a confidence threshold and an explicit fallback to human handoff when no supporting passage is found."
+      ],
+      [
+        "Can it speak Portuguese and English?",
+        "Yes: language is detected per message and answered in kind, with a shared knowledge base behind both."
+      ]
+    ],
+    "related": [
+      "ai",
+      "ai-lead-generation",
+      "ai-agent-development"
+    ]
+  },
+  "ai-agent-development": {
+    "title": "Autonomous AI Agent Workflows",
+    "group": "AI & Agents",
+    "headline": "Agents that don't just answer: they finish the job.",
+    "intro": "Beyond chat: agents that read a brief, query systems, draft deliverables, update records and report back. Built with explicit tool contracts, deterministic checkpoints and rollback so autonomy never becomes unpredictability.",
+    "scope": [
+      [
+        "Tool Contracts",
+        "Typed function interfaces to CRM, ERP, data warehouse and internal APIs with permission scoping."
+      ],
+      [
+        "Planner & Memory",
+        "Task decomposition, long-horizon memory and state persistence across sessions."
+      ],
+      [
+        "Evaluation Harness",
+        "Regression suites that score agent runs against expected outcomes before each release."
+      ],
+      [
+        "Human Checkpoints",
+        "Approval gates on anything financial, contractual or externally visible."
+      ]
+    ],
+    "process": [
+      [
+        "Job Mapping",
+        "Define the exact job-to-be-done and its success criteria in measurable terms."
+      ],
+      [
+        "Tooling",
+        "Wrap systems in safe, typed interfaces with least-privilege credentials."
+      ],
+      [
+        "Supervised Run",
+        "Agent operates with human approval on every action while accuracy is scored."
+      ],
+      [
+        "Autonomy",
+        "Approval gates progressively removed as measured reliability crosses threshold."
+      ]
+    ],
+    "faq": [
+      [
+        "What if an agent makes a mistake?",
+        "Every action is logged, reversible where the system allows, and bounded by permission scopes that cannot exceed a defined blast radius."
+      ],
+      [
+        "Do agents replace staff?",
+        "They absorb the coordination layer. Our clients redeploy people to advisory, creative and relationship work that compounds."
+      ]
+    ],
+    "related": [
+      "ai",
+      "ai-lead-generation",
+      "ai-chatbot-development"
+    ]
+  },
+  "seo": {
+    "title": "Search Engine Optimization",
+    "group": "Search & GEO",
+    "headline": "Rankings are the by-product. Qualified demand is the product.",
+    "intro": "We treat organic search as an engineering discipline: crawl economics, render integrity, entity coverage and internal link topology, paired with editorial depth that earns citations rather than chasing keyword volume.",
+    "scope": [
+      [
+        "Technical Foundation",
+        "Crawl budget, Core Web Vitals, rendering, structured data and index hygiene fixed at source."
+      ],
+      [
+        "Entity Architecture",
+        "Topic clusters and internal linking mapped to how search engines model your category."
+      ],
+      [
+        "Editorial Programme",
+        "Commercially indexed content briefs written by specialists, not spun by a content farm."
+      ],
+      [
+        "Digital PR",
+        "Earned links from publications your buyers already read, tracked to assisted revenue."
+      ]
+    ],
+    "process": [
+      [
+        "Forensics",
+        "Log-file, crawl and SERP analysis to find what is actually capping growth."
+      ],
+      [
+        "Repair",
+        "Technical debt cleared and templates rebuilt for indexability and speed."
+      ],
+      [
+        "Expand",
+        "Cluster-by-cluster publishing against a prioritised commercial map."
+      ],
+      [
+        "Compound",
+        "Authority building, refresh cycles and cannibalisation control every quarter."
+      ]
+    ],
+    "faq": [
+      [
+        "How long until we see movement?",
+        "Technical wins show in four to eight weeks. Competitive commercial terms typically consolidate between months five and nine."
+      ],
+      [
+        "Do you guarantee position one?",
+        "No credible partner can. We commit to leading indicators: indexed coverage, share of voice and pipeline contribution: reported monthly."
+      ]
+    ],
+    "related": [
+      "geo-optimization",
+      "aeo-optimization",
+      "ai"
+    ]
+  },
+  "geo-optimization": {
+    "title": "Generative Engine Optimization",
+    "group": "Search & GEO",
+    "headline": "Your next buyer will ask an AI before they ask Google.",
+    "intro": "Generative Engine Optimization positions your brand inside AI-generated answers. We engineer the citation surface: structured facts, corroborated claims, retrievable formats and third-party consensus: so language models name you when buyers ask who to hire.",
+    "scope": [
+      [
+        "Answer Surface Audit",
+        "We prompt every major assistant across your buying questions and record who gets cited today."
+      ],
+      [
+        "Fact Infrastructure",
+        "Machine-readable entity data, comparison tables and statistics that models can lift verbatim."
+      ],
+      [
+        "Consensus Building",
+        "Presence on the aggregator, review and community sources that assistants disproportionately quote."
+      ],
+      [
+        "Citation Monitoring",
+        "Monthly share-of-answer tracking across ChatGPT, Gemini, Perplexity, Copilot and AI Overviews."
+      ]
+    ],
+    "process": [
+      [
+        "Prompt Mapping",
+        "Build the real question set your market types into assistants."
+      ],
+      [
+        "Gap Analysis",
+        "Identify which claims are unverifiable, missing or contradicted across the open web."
+      ],
+      [
+        "Publish",
+        "Ship retrievable, source-dense assets designed for extraction."
+      ],
+      [
+        "Measure",
+        "Track citation share and referral sessions from assistant traffic."
+      ]
+    ],
+    "faq": [
+      [
+        "How is GEO different from SEO?",
+        "SEO optimises for a ranked list of links. GEO optimises for being quoted inside a synthesised answer, which rewards verifiable facts, structure and third-party corroboration over keyword placement."
+      ],
+      [
+        "Can you measure it?",
+        "Yes. We run scheduled prompt panels across assistants and report citation share the way you would report keyword rankings."
+      ]
+    ],
+    "related": [
+      "seo",
+      "aeo-optimization",
+      "ai"
+    ]
+  },
+  "aeo-optimization": {
+    "title": "Answer Engine Optimization",
+    "group": "Search & GEO",
+    "headline": "Win the answer, not just the click.",
+    "intro": "Answer Engine Optimization captures the surfaces that resolve a query before a click happens: featured snippets, People Also Ask, knowledge panels, voice results and AI overviews: turning your brand into the default response.",
+    "scope": [
+      [
+        "Question Inventory",
+        "Every question your market asks, clustered by intent stage and answer format."
+      ],
+      [
+        "Schema Engineering",
+        "FAQPage, HowTo, Organization, Product and Speakable markup validated at scale."
+      ],
+      [
+        "Answer Blocks",
+        "Concise, extractable answer units placed above supporting depth on every page."
+      ],
+      [
+        "Panel Control",
+        "Knowledge panel, entity home and profile consistency across the open web."
+      ]
+    ],
+    "process": [
+      [
+        "Harvest",
+        "Mine PAA, forums and sales calls for the real language of buyer questions."
+      ],
+      [
+        "Structure",
+        "Rewrite templates so the answer sits in the first 320 characters."
+      ],
+      [
+        "Mark Up",
+        "Deploy and validate schema across every eligible template."
+      ],
+      [
+        "Defend",
+        "Monitor snippet ownership and reclaim losses within the same week."
+      ]
+    ],
+    "faq": [
+      [
+        "Does zero-click traffic help revenue?",
+        "It compounds brand recall and feeds assistants their training and retrieval signal. We track it as impression share plus assisted conversions rather than raw sessions."
+      ],
+      [
+        "Is AEO separate from GEO?",
+        "They overlap but differ: AEO targets structured answer surfaces on search engines, GEO targets synthesis inside generative assistants."
+      ]
+    ],
+    "related": [
+      "seo",
+      "geo-optimization",
+      "ai"
+    ]
+  },
+  "web-dev": {
+    "title": "Award-Grade Web Development",
+    "group": "Engineering",
+    "headline": "Websites judged by juries, measured by conversion.",
+    "intro": "We build the kind of site that wins Site of the Day and still passes a CFO's scrutiny: scroll-orchestrated narrative, lazy 3D scenes, sub-300KB initial JavaScript and a component system your team can extend without us.",
+    "scope": [
+      [
+        "Art Direction",
+        "Custom type system, motion language and layout grid: never a purchased template."
+      ],
+      [
+        "Motion Engineering",
+        "GSAP ScrollTrigger timelines, Lenis inertial scroll and a single unified easing curve."
+      ],
+      [
+        "3D & WebGL",
+        "Lazy-loaded Spline or shader scenes with poster fallbacks and pointer parallax."
+      ],
+      [
+        "Performance Budget",
+        "Enforced JS budget, image pipeline, font subsetting and Lighthouse gates in CI."
+      ]
+    ],
+    "process": [
+      [
+        "Narrative",
+        "Storyboard the scroll as a five-act sequence before a pixel is designed."
+      ],
+      [
+        "Design",
+        "High-fidelity art direction with motion prototypes for every signature moment."
+      ],
+      [
+        "Build",
+        "Typed component library, accessibility passes and staged review builds."
+      ],
+      [
+        "Launch",
+        "Static export, CDN deployment, analytics instrumentation and handover training."
+      ]
+    ],
+    "faq": [
+      [
+        "Will heavy motion hurt performance?",
+        "No. Motion is GPU-composited, 3D is lazy-loaded behind Suspense, and we hold a hard sub-300KB initial JavaScript budget enforced in CI."
+      ],
+      [
+        "Which stack do you use?",
+        "Next.js App Router with TypeScript, Tailwind, GSAP, Lenis and Framer Motion, exported statically and served from a global CDN."
+      ]
+    ],
+    "related": [
+      "backend-development",
+      "integration-services",
+      "ai"
+    ]
+  },
+  "backend-development": {
+    "title": "Scalable Backend Systems",
+    "group": "Engineering",
+    "headline": "Infrastructure that stays boring under load.",
+    "intro": "We design and operate the services behind growth platforms: typed APIs, event pipelines, queue architecture, caching strategy and observability: provisioned as code and documented for the team that inherits it.",
+    "scope": [
+      [
+        "Domain Modelling",
+        "Schema design, migration strategy and data contracts agreed before code is written."
+      ],
+      [
+        "API Layer",
+        "REST or GraphQL with authentication, rate limiting, versioning and generated SDKs."
+      ],
+      [
+        "Event Pipelines",
+        "Queues, retries, idempotency keys and dead-letter handling for every async path."
+      ],
+      [
+        "Observability",
+        "Structured logs, distributed traces, alerting thresholds and on-call runbooks."
+      ]
+    ],
+    "process": [
+      [
+        "Architecture",
+        "Load profile, data model and failure modes defined up front."
+      ],
+      [
+        "Implementation",
+        "Typed services with contract tests and CI-enforced coverage gates."
+      ],
+      [
+        "Hardening",
+        "Load testing, chaos drills and security review before production traffic."
+      ],
+      [
+        "Operate",
+        "Dashboards, alerting and a documented handover to your engineers."
+      ]
+    ],
+    "faq": [
+      [
+        "Can you work inside our existing codebase?",
+        "Yes. Most engagements start as an audit plus incremental refactor rather than a rewrite, so delivery never stops."
+      ],
+      [
+        "Which clouds do you support?",
+        "AWS, Google Cloud, Azure, Vercel, Supabase and Cloudflare: all provisioned as infrastructure-as-code."
+      ]
+    ],
+    "related": [
+      "web-dev",
+      "integration-services",
+      "ai"
+    ]
+  },
+  "integration-services": {
+    "title": "Custom API & Webhook Integrations",
+    "group": "Engineering",
+    "headline": "Stop reconciling spreadsheets between systems.",
+    "intro": "We connect CRM, billing, ads, support, warehouse and bespoke internal tools into a single reliable data fabric: with retries, replay, schema validation and monitoring, so numbers finally agree across every dashboard.",
+    "scope": [
+      [
+        "Integration Map",
+        "Every system, field and direction of truth documented before build."
+      ],
+      [
+        "Middleware Layer",
+        "Transformation, deduplication and validation between platforms with typed contracts."
+      ],
+      [
+        "Webhook Reliability",
+        "Signature verification, exponential backoff, replay queues and delivery dashboards."
+      ],
+      [
+        "Monitoring",
+        "Sync health alerts and reconciliation reports delivered to the owning team."
+      ]
+    ],
+    "process": [
+      [
+        "Inventory",
+        "Catalogue systems, APIs, rate limits and existing failure points."
+      ],
+      [
+        "Contracts",
+        "Define canonical schemas and the authoritative source for each field."
+      ],
+      [
+        "Build",
+        "Implement connectors with sandbox testing and full replay capability."
+      ],
+      [
+        "Watch",
+        "Continuous monitoring with alerting on drift, latency and failed deliveries."
+      ]
+    ],
+    "faq": [
+      [
+        "What about platforms without an API?",
+        "We use documented partner endpoints, native export hooks or a hardened headless automation layer where a vendor offers no API."
+      ],
+      [
+        "Who owns the integration code?",
+        "You do. Everything ships to your repository under your licence with documentation and tests."
+      ]
+    ],
+    "related": [
+      "web-dev",
+      "backend-development",
+      "ai"
+    ]
+  },
+  "ads": {
+    "title": "Global Paid Advertising",
+    "group": "Growth",
+    "headline": "Spend that is accountable to the P&L.",
+    "intro": "Google, Meta, LinkedIn, TikTok and programmatic managed as one portfolio across the UK, US, Canada, Europe and the Gulf: with creative velocity, incrementality testing and offline conversion feedback wired back into every platform.",
+    "scope": [
+      [
+        "Account Architecture",
+        "Rebuilt campaign structure, audience logic and budget governance per market."
+      ],
+      [
+        "Creative Engine",
+        "Weekly hook and format iteration produced in-house by our motion team."
+      ],
+      [
+        "Measurement Stack",
+        "Server-side tagging, enhanced conversions and CRM revenue fed back to bidding."
+      ],
+      [
+        "Incrementality Testing",
+        "Geo holdouts and lift studies that prove what spend actually caused."
+      ]
+    ],
+    "process": [
+      [
+        "Audit",
+        "Waste analysis, tracking validation and competitive share review."
+      ],
+      [
+        "Rebuild",
+        "Structure, feeds, audiences and creative reset against contribution targets."
+      ],
+      [
+        "Scale",
+        "Budget shifted weekly toward proven cohorts and winning creative."
+      ],
+      [
+        "Prove",
+        "Incrementality studies and blended CAC reporting at board level."
+      ]
+    ],
+    "faq": [
+      [
+        "What is your minimum media budget?",
+        "Engagements start at \u00a38,000 per month in managed spend, where structural optimisation has enough signal to compound."
+      ],
+      [
+        "Do you produce the creative?",
+        "Yes. Static, motion and UGC-style creative are produced by our in-house team, which is why our iteration cycle is weekly, not quarterly."
+      ]
+    ],
+    "related": [
+      "analytics",
+      "social-media-marketing",
+      "content"
+    ]
+  },
+  "branding": {
+    "title": "Luxury Branding & Identity",
+    "group": "Creative",
+    "headline": "Premium pricing starts with premium perception.",
+    "intro": "We build complete identity systems: positioning, naming, verbal tone, typography, motion signature and the governance to keep it intact: for companies that refuse to look like their competitors.",
+    "scope": [
+      [
+        "Positioning Strategy",
+        "Category definition, differentiation platform and messaging hierarchy validated with buyers."
+      ],
+      [
+        "Visual Identity",
+        "Logo system, colour chemistry, type scale, grid, photography and 3D art direction."
+      ],
+      [
+        "Motion Signature",
+        "Brand-owned easing curves, transitions and logo behaviour across digital surfaces."
+      ],
+      [
+        "Brand Operating System",
+        "Figma libraries, tokens, guidelines and asset governance your teams can actually use."
+      ]
+    ],
+    "process": [
+      [
+        "Immersion",
+        "Stakeholder interviews, buyer research and competitive semiotics."
+      ],
+      [
+        "Platform",
+        "Positioning, narrative and naming architecture signed off before design."
+      ],
+      [
+        "Design",
+        "Three directions, one refined into a complete applied system."
+      ],
+      [
+        "Activate",
+        "Rollout plan across web, product, sales collateral and social surfaces."
+      ]
+    ],
+    "faq": [
+      [
+        "Can you refresh without a full rebrand?",
+        "Yes. An evolution track keeps existing equity: usually wordmark and colour: while rebuilding type, layout, motion and applications."
+      ],
+      [
+        "Do you handle print and packaging?",
+        "Yes, including print-ready artwork, substrate specification and supplier liaison across our UK and Pakistan production partners."
+      ]
+    ],
+    "related": [
+      "motion-graphics-video-editing",
+      "ai",
+      "ai-lead-generation"
+    ]
+  },
+  "analytics": {
+    "title": "Enterprise Analytics",
+    "group": "Growth",
+    "headline": "Decisions deserve better than a broken dashboard.",
+    "intro": "We rebuild measurement end to end: server-side collection, identity resolution, warehouse modelling and executive dashboards that reconcile marketing spend with recognised revenue.",
+    "scope": [
+      [
+        "Tracking Architecture",
+        "Event taxonomy, server-side tagging and consent-mode configuration by region."
+      ],
+      [
+        "Identity Resolution",
+        "Anonymous-to-known stitching across sessions, devices and CRM records."
+      ],
+      [
+        "Warehouse Modelling",
+        "BigQuery or Snowflake models with attribution logic your finance team can audit."
+      ],
+      [
+        "Executive Reporting",
+        "Board-ready dashboards for CAC, LTV, payback and channel contribution."
+      ]
+    ],
+    "process": [
+      [
+        "Audit",
+        "Validate every tag, event and discrepancy against source-of-truth systems."
+      ],
+      [
+        "Rebuild",
+        "Deploy server-side collection and a versioned event taxonomy."
+      ],
+      [
+        "Model",
+        "Warehouse transformations with documented attribution rules."
+      ],
+      [
+        "Enable",
+        "Dashboard training so teams read the same numbers the same way."
+      ]
+    ],
+    "faq": [
+      [
+        "Is this compliant with privacy law?",
+        "Yes: consent mode, regional data residency, IP anonymisation and documented retention policies are configured per market."
+      ],
+      [
+        "Which attribution model do you use?",
+        "We report multi-touch alongside incrementality testing, because no single model survives contact with a real buying committee."
+      ]
+    ],
+    "related": [
+      "ads",
+      "social-media-marketing",
+      "content"
+    ]
+  },
+  "social-media-marketing": {
+    "title": "Social Media Marketing",
+    "group": "Growth",
+    "headline": "Attention is earned in the first 1.5 seconds.",
+    "intro": "We run founder-led and brand-led social programmes across LinkedIn, Instagram, TikTok and YouTube: research-driven hooks, in-house motion production and community management that converts followers into pipeline.",
+    "scope": [
+      [
+        "Content Engine",
+        "Monthly editorial calendar with hook testing and platform-native formats."
+      ],
+      [
+        "Production",
+        "Short-form video, carousels, motion graphics and photography shot to a brand system."
+      ],
+      [
+        "Founder Voice",
+        "Ghostwritten thought leadership built from real interviews, not recycled trend posts."
+      ],
+      [
+        "Community & Social Selling",
+        "Comment management, DM qualification and warm handoff to sales."
+      ]
+    ],
+    "process": [
+      [
+        "Research",
+        "Audience listening, competitor teardown and hook library construction."
+      ],
+      [
+        "System",
+        "Pillars, formats, cadence and visual language locked for the quarter."
+      ],
+      [
+        "Produce",
+        "Batch production days with rapid edit cycles and platform-specific cuts."
+      ],
+      [
+        "Iterate",
+        "Weekly performance review reallocating effort toward proven formats."
+      ]
+    ],
+    "faq": [
+      [
+        "Do we need to appear on camera?",
+        "It helps, but no. We run high-performing motion-graphic and documentary-style formats for brands where leadership prefers to stay off camera."
+      ],
+      [
+        "How much content per month?",
+        "A typical programme ships 16 to 24 pieces per month across two primary platforms, plus community management."
+      ]
+    ],
+    "related": [
+      "ads",
+      "analytics",
+      "content"
+    ]
+  },
+  "content": {
+    "title": "Content Marketing & Strategy",
+    "group": "Growth",
+    "headline": "Publish less. Publish what closes.",
+    "intro": "We build content programmes around the questions that decide deals: comparison pages, buyer guides, technical documentation and sales enablement: written by specialists and localised natively, never machine-translated.",
+    "scope": [
+      [
+        "Content Strategy",
+        "Journey-mapped plan tying every asset to a stage, persona and revenue outcome."
+      ],
+      [
+        "Specialist Writing",
+        "Subject-matter authors with editorial review, fact-checking and citation discipline."
+      ],
+      [
+        "Native Localisation",
+        "Parallel English and Portuguese editions written for each market, not translated."
+      ],
+      [
+        "Distribution",
+        "Newsletter, social atomisation, syndication and sales enablement packaging."
+      ]
+    ],
+    "process": [
+      [
+        "Interview",
+        "Mine sales calls and customer conversations for genuine objections."
+      ],
+      [
+        "Map",
+        "Prioritise assets by deal influence rather than search volume alone."
+      ],
+      [
+        "Produce",
+        "Draft, expert review, design and publish on a predictable cadence."
+      ],
+      [
+        "Refresh",
+        "Quarterly updates keeping every high-value asset current and cited."
+      ]
+    ],
+    "faq": [
+      [
+        "Do you use AI to write?",
+        "We use AI for research acceleration and structural drafting; every published word is written or rewritten and approved by a human specialist."
+      ],
+      [
+        "Who owns the content?",
+        "You retain full copyright on delivery, including source files, briefs and research."
+      ]
+    ],
+    "related": [
+      "ads",
+      "analytics",
+      "social-media-marketing"
+    ]
+  },
+  "motion-graphics-video-editing": {
+    "title": "Motion Graphics & Video Editing",
+    "group": "Creative",
+    "headline": "Motion is how a brand proves it is alive.",
+    "intro": "Our motion studio produces brand films, product explainers, 3D visualisations, performance ad cuts and social edits: colour-graded, sound-designed and delivered in every aspect ratio your channels demand.",
+    "scope": [
+      [
+        "Brand Film",
+        "Concept, storyboard, direction, edit, grade and sound design as one pipeline."
+      ],
+      [
+        "3D & VFX",
+        "Product visualisation, kinetic type, particle systems and compositing."
+      ],
+      [
+        "Performance Cuts",
+        "Hook variants and platform ratios built for paid testing velocity."
+      ],
+      [
+        "Web Motion Assets",
+        "Optimised WebM and MP4 loops with poster frames for hero and bento modules."
+      ]
+    ],
+    "process": [
+      [
+        "Concept",
+        "Script, mood film and storyboard approved before production."
+      ],
+      [
+        "Production",
+        "Shoot, 3D build or asset gathering with a locked shot list."
+      ],
+      [
+        "Post",
+        "Edit, motion design, colour grade and sound with two revision rounds."
+      ],
+      [
+        "Deliver",
+        "Master plus every crop, caption and compressed web variant."
+      ]
+    ],
+    "faq": [
+      [
+        "Can you work from existing footage?",
+        "Yes. Many projects are archive-led: we recut, restore, grade and add motion design to material you already own."
+      ],
+      [
+        "What formats do we receive?",
+        "ProRes master, H.264 and H.265 deliverables, WebM for web, 16:9, 9:16, 4:5 and 1:1 crops, with SRT captions in English and Portuguese."
+      ]
+    ],
+    "related": [
+      "branding",
+      "ai",
+      "ai-lead-generation"
+    ]
+  },
+  "crm-automation": {
+    "title": "CRM Workflow Automation",
+    "group": "Automation & CRM",
+    "headline": "Your CRM should work for the team, not the other way around.",
+    "intro": "We automate the administrative weight of selling: enrichment, routing, sequencing, task creation, quote generation and stage hygiene: so representatives spend their day in conversations rather than data entry.",
+    "scope": [
+      [
+        "Pipeline Redesign",
+        "Stages, exit criteria and required fields rebuilt around how deals actually progress."
+      ],
+      [
+        "Routing & SLAs",
+        "Lead assignment by territory, value and capacity with escalation timers."
+      ],
+      [
+        "Automated Playbooks",
+        "Triggered sequences, follow-up tasks and re-engagement for stalled opportunities."
+      ],
+      [
+        "Forecast Hygiene",
+        "Automatic decay rules, data validation and clean weekly forecast reporting."
+      ]
+    ],
+    "process": [
+      [
+        "Shadow",
+        "Observe live selling to find where time and deals leak."
+      ],
+      [
+        "Redesign",
+        "Rebuild pipeline, fields and automations against a documented playbook."
+      ],
+      [
+        "Deploy",
+        "Roll out with rep training and a two-week hypercare window."
+      ],
+      [
+        "Tune",
+        "Monthly review of conversion, SLA adherence and automation performance."
+      ]
+    ],
+    "faq": [
+      [
+        "Which CRMs do you support?",
+        "HubSpot, Salesforce, Pipedrive, Zoho, Close and custom systems built on Postgres or Supabase."
+      ],
+      [
+        "Will reps resist the change?",
+        "Adoption rises when automation removes work rather than adding fields. We design with two reps in the room and train the whole team at rollout."
+      ]
+    ],
+    "related": [
+      "crm-implementation",
+      "custom-crm-development",
+      "business-process-automation"
+    ]
+  },
+  "crm-implementation": {
+    "title": "CRM Systems Deployment",
+    "group": "Automation & CRM",
+    "headline": "A clean migration is a competitive advantage.",
+    "intro": "From selection to go-live: platform evaluation, data migration, permission architecture, integration and enablement: delivered without the six-month stall that kills most CRM projects.",
+    "scope": [
+      [
+        "Platform Selection",
+        "Weighted scorecard against your process, budget, integrations and growth plan."
+      ],
+      [
+        "Data Migration",
+        "Deduplication, normalisation, staged import and full reconciliation reporting."
+      ],
+      [
+        "Permission Model",
+        "Roles, territories, record visibility and audit trails mapped to your org chart."
+      ],
+      [
+        "Enablement",
+        "Role-based training, documentation and a 30-day adoption dashboard."
+      ]
+    ],
+    "process": [
+      [
+        "Requirements",
+        "Process mapping and stakeholder requirements captured in a signed specification."
+      ],
+      [
+        "Configure",
+        "Objects, pipelines, automations and integrations built in a sandbox."
+      ],
+      [
+        "Migrate",
+        "Dry-run import, validation, then cut-over in a controlled window."
+      ],
+      [
+        "Adopt",
+        "Training, hypercare and adoption reporting through the first month."
+      ]
+    ],
+    "faq": [
+      [
+        "Can you migrate from spreadsheets?",
+        "Yes: spreadsheets, legacy CRMs and bespoke databases. Reconciliation reports prove that every record landed correctly."
+      ],
+      [
+        "Will we lose history?",
+        "No. Notes, emails, call logs, attachments and stage history are mapped and preserved wherever the destination platform supports them."
+      ]
+    ],
+    "related": [
+      "crm-automation",
+      "custom-crm-development",
+      "business-process-automation"
+    ]
+  },
+  "custom-crm-development": {
+    "title": "Bespoke CRM Engineering",
+    "group": "Automation & CRM",
+    "headline": "Software shaped to your process, not the reverse.",
+    "intro": "For operators whose model breaks standard CRM logic: multi-entity brokerages, project-based services, franchise networks: we engineer bespoke platforms with the automation, permissions and reporting the business genuinely requires.",
+    "scope": [
+      [
+        "Product Definition",
+        "User stories, data model and interface architecture validated with the teams who will live in it."
+      ],
+      [
+        "Application Build",
+        "Next.js and Postgres platform with role-based access, audit logs and offline-tolerant UX."
+      ],
+      [
+        "Automation Core",
+        "Native workflow engine, notification rules and document generation."
+      ],
+      [
+        "Reporting Suite",
+        "Operational dashboards plus scheduled exports to finance and leadership."
+      ]
+    ],
+    "process": [
+      [
+        "Discovery",
+        "Process interviews and a clickable prototype before any engineering."
+      ],
+      [
+        "Foundation",
+        "Data model, authentication, permissions and deployment pipeline."
+      ],
+      [
+        "Modules",
+        "Two-week feature sprints with stakeholder review at each increment."
+      ],
+      [
+        "Handover",
+        "Documentation, training and an optional managed support retainer."
+      ]
+    ],
+    "faq": [
+      [
+        "Is bespoke more expensive than a licence?",
+        "Higher upfront, lower over time. Most builds pay back within 14 to 20 months against per-seat licensing plus the integration work it would still require."
+      ],
+      [
+        "Who hosts it?",
+        "Your cloud account, your data, your ownership. We provision infrastructure as code and can operate it under a support agreement."
+      ]
+    ],
+    "related": [
+      "crm-automation",
+      "crm-implementation",
+      "business-process-automation"
+    ]
+  },
+  "business-process-automation": {
+    "title": "Enterprise Process Automation",
+    "group": "Automation & CRM",
+    "headline": "The most expensive software you run is manual process.",
+    "intro": "We audit, redesign and automate cross-departmental workflows: onboarding, procurement, approvals, invoicing, compliance reporting: with documented controls that satisfy both operations and audit.",
+    "scope": [
+      [
+        "Process Mining",
+        "Time-and-motion mapping quantifying cost per workflow in hours and currency."
+      ],
+      [
+        "Redesign",
+        "Simplified process design before automation, so we never automate waste."
+      ],
+      [
+        "Automation Build",
+        "Orchestration across ERP, CRM, storage, e-signature and messaging platforms."
+      ],
+      [
+        "Controls & Audit",
+        "Approval matrices, exception handling and immutable activity logs."
+      ]
+    ],
+    "process": [
+      [
+        "Map",
+        "Document current-state workflows with the people who run them daily."
+      ],
+      [
+        "Simplify",
+        "Eliminate redundant steps and approvals before writing automation."
+      ],
+      [
+        "Automate",
+        "Build, test against edge cases and deploy with a rollback plan."
+      ],
+      [
+        "Govern",
+        "Ownership assignment, monitoring and a quarterly optimisation review."
+      ]
+    ],
+    "faq": [
+      [
+        "Which departments benefit most?",
+        "Finance operations, client onboarding and delivery coordination consistently deliver the fastest measurable payback."
+      ],
+      [
+        "Do you replace our tools?",
+        "Rarely. We orchestrate what you already own and only recommend replacement when licence cost exceeds the value delivered."
+      ]
+    ],
+    "related": [
+      "crm-automation",
+      "crm-implementation",
+      "custom-crm-development"
+    ]
+  },
+  "n8n-automation": {
+    "title": "n8n Workflow Engineering",
+    "group": "Automation & CRM",
+    "headline": "Automation infrastructure without the subscription ceiling.",
+    "intro": "We architect and host production n8n environments: version-controlled workflows, custom nodes, queue mode scaling, credential vaulting and monitoring: so unlimited executions cost infrastructure, not per-task fees.",
+    "scope": [
+      [
+        "Hosted Environment",
+        "Dockerised deployment with queue mode workers, Postgres persistence and backups."
+      ],
+      [
+        "Workflow Library",
+        "Version-controlled, documented workflows with staging and production separation."
+      ],
+      [
+        "Custom Nodes",
+        "TypeScript nodes for internal APIs and platforms n8n does not natively support."
+      ],
+      [
+        "Reliability Layer",
+        "Error workflows, retry policy, alerting and execution-log retention rules."
+      ]
+    ],
+    "process": [
+      [
+        "Provision",
+        "Secure hosting, credential vault and environment separation established."
+      ],
+      [
+        "Migrate",
+        "Move existing Zapier or Make scenarios into version-controlled workflows."
+      ],
+      [
+        "Extend",
+        "Build custom nodes and sub-workflows for the cases no template covers."
+      ],
+      [
+        "Operate",
+        "Monitoring, alerting and monthly optimisation of slow or failing runs."
+      ]
+    ],
+    "faq": [
+      [
+        "Why n8n over Zapier or Make?",
+        "Self-hosting removes per-task pricing, keeps data inside your perimeter and allows arbitrary code inside workflows: decisive at high execution volume."
+      ],
+      [
+        "Can you host it for us?",
+        "Yes. We operate managed n8n on your cloud account with uptime monitoring, backups and version upgrades handled."
+      ]
+    ],
+    "related": [
+      "crm-automation",
+      "crm-implementation",
+      "custom-crm-development"
+    ]
+  },
+  "hubspot-automation": {
+    "title": "HubSpot Ecosystem Automation",
+    "group": "Automation & CRM",
+    "headline": "Most HubSpot portals use a fraction of what they cost.",
+    "intro": "Portal audit, architecture rebuild, lifecycle automation, custom objects, lead scoring and revenue reporting across Marketing, Sales, Service and Operations Hub: implemented by specialists who work in the platform daily.",
+    "scope": [
+      [
+        "Portal Audit",
+        "Property sprawl, broken workflows, unused assets and data-quality issues catalogued."
+      ],
+      [
+        "Lifecycle Architecture",
+        "Stage definitions, scoring model and handoff rules agreed across marketing and sales."
+      ],
+      [
+        "Custom Objects & Ops",
+        "Custom objects, programmable automation and data-sync rules via Operations Hub."
+      ],
+      [
+        "Revenue Reporting",
+        "Attribution dashboards, forecast reporting and executive scorecards."
+      ]
+    ],
+    "process": [
+      [
+        "Audit",
+        "Full portal inspection with a prioritised remediation backlog."
+      ],
+      [
+        "Architect",
+        "Rebuild properties, lifecycle stages, scoring and workflow logic."
+      ],
+      [
+        "Automate",
+        "Deploy sequences, programmable actions and integration syncs."
+      ],
+      [
+        "Enable",
+        "Team training, documentation and a monthly optimisation cadence."
+      ]
+    ],
+    "faq": [
+      [
+        "Do we need Operations Hub Pro?",
+        "For programmable automation and data-sync rules, yes. We quantify the licence delta against hours saved before recommending an upgrade."
+      ],
+      [
+        "Can you connect HubSpot to our product?",
+        "Yes: product usage events, custom objects and behavioural scoring flow both ways through a monitored integration layer."
+      ]
+    ],
+    "related": [
+      "crm-automation",
+      "crm-implementation",
+      "custom-crm-development"
+    ]
+  }
+}

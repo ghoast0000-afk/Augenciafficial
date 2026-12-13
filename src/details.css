@@ -1,0 +1,378 @@
+.detail {
+  padding-top: calc(var(--nav-height) + clamp(56px, 5vw, 120px));
+  overflow-wrap: anywhere;
+}
+.detail::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset: 0 0 auto;
+  height: min(120svh, 90vw);
+  opacity: 0.39;
+  background: url('/images/air.webp') 155% center / 87% auto no-repeat;
+  mix-blend-mode: screen;
+  z-index: -1;
+  mask-image: linear-gradient(black, black 40%, transparent);
+}
+.page-heading {
+  padding-bottom: clamp(54px, 6vw, 130px);
+}
+.page-heading .display {
+  font-size: clamp(60px, 6.35vw, 135px);
+  margin: 30px 0 0 -0.04em;
+  max-width: 14em;
+  line-height: 1.03;
+}
+.page-heading .body-text {
+  max-width: 34em;
+  margin-top: 33px;
+  text-wrap: pretty;
+}
+.page-heading .action {
+  margin-top: 34px;
+}
+.back {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-weight: 400;
+  font-size: 16px;
+  margin-bottom: clamp(44px, 5vw, 90px);
+  color: var(--secondary);
+  width: fit-content;
+}
+.back svg {
+  transition: transform 0.4s var(--ease);
+}
+.back:hover svg {
+  transform: translateX(-4px);
+}
+.back:hover {
+  color: white;
+}
+.endnote {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+  margin-top: var(--section);
+  border-block: 1px solid var(--line);
+  padding-block: clamp(60px, 7vw, 140px);
+}
+.endnote p {
+  max-width: 12.5em;
+  text-wrap: balance;
+  font-size: clamp(40px, 5.4vw, 98px);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+.detail-block {
+  display: grid;
+  grid-template-columns: 34% 57%;
+  justify-content: space-between;
+  margin-bottom: clamp(64px, 8.5vw, 180px);
+}
+.detail-block h2,
+.more-reading h2,
+.founders h2,
+.account blockquote {
+  font-size: clamp(32px, 3.1vw, 60px);
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: -0.045em;
+}
+.detail-block h3:not(.accordion h3) {
+  font-size: clamp(22px, 1.9vw, 34px);
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+.scope {
+  padding-block: clamp(24px, 2.6vw, 54px);
+}
+.scope .micro {
+  color: #adacff;
+  display: block;
+  margin-bottom: 13px;
+}
+.detail a.text-link {
+  color: var(--ink);
+  margin-top: 22px;
+}
+.service-top {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 55% 43%;
+  justify-content: space-between;
+}
+.service-top .display {
+  font-size: clamp(56px, 5.05vw, 118px);
+  text-wrap: pretty;
+}
+.service-art {
+  aspect-ratio: 1;
+  width: 100%;
+}
+.service-top .body-text {
+  max-width: 29em;
+}
+.directory-filter {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  position: relative;
+  margin: 0 0 32px auto;
+  width: fit-content;
+  color: var(--secondary);
+}
+.directory-filter select {
+  appearance: none;
+  border-bottom: 1px solid var(--line);
+  color: white;
+  padding: 11px 38px 11px 12px;
+  background: #050611;
+  font-size: 16px;
+}
+.directory-filter svg {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+.service-directory a {
+  display: grid;
+  grid-template-columns: 21% 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding-block: clamp(20px, 2.25vw, 50px);
+}
+.service-directory a span:nth-child(2) {
+  font-size: clamp(25px, 2.35vw, 44px);
+  letter-spacing: -0.036em;
+  line-height: 1.22;
+  transition:
+    transform 0.5s var(--ease),
+    color 0.4s;
+}
+.service-directory a .micro {
+  color: var(--secondary);
+}
+.service-directory a:hover span:nth-child(2) {
+  transform: translateX(8px);
+  color: #abaaef;
+}
+.more-reading {
+  margin-top: clamp(60px, 8vw, 140px);
+}
+.more-reading h2 {
+  margin-bottom: 38px;
+}
+.detail-picture {
+  margin-bottom: 7vw;
+}
+.detail-picture > div {
+  height: min(68svh, 52vw);
+  overflow: hidden;
+}
+.detail-picture :is(img, picture, div[data-depth]) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.detail-picture figcaption {
+  color: var(--secondary);
+  font-size: 14px;
+  margin-top: 14px;
+  font-weight: 400;
+}
+.detail-metric {
+  font-family: Clash, Satoshi, sans-serif;
+  font-size: clamp(68px, 8vw, 190px);
+  line-height: 1;
+  margin-block: 8px 16px;
+  letter-spacing: -0.05em;
+}
+.account {
+  padding-block: clamp(48px, 5vw, 118px);
+  border-block: 1px solid var(--line);
+}
+.account blockquote {
+  line-height: 1.21;
+  text-wrap: balance;
+  max-width: 23em;
+}
+.detail figcaption .attribution {
+  margin-top: 30px;
+}
+.story {
+  padding-top: 4vw;
+  border-top: 1px solid var(--line);
+  margin-bottom: 5vw;
+}
+.story .detail-metric {
+  font-size: clamp(64px, 6.7vw, 130px);
+  margin-block: 28px 8px;
+}
+.story blockquote {
+  font-size: clamp(23px, 2.1vw, 41px);
+  line-height: 1.32;
+  letter-spacing: -0.03em;
+}
+.byline {
+  font-size: clamp(15px, 1.2vw, 22px);
+  color: #afacff;
+  margin-top: 22px;
+}
+.prose {
+  max-width: 38em;
+  margin-inline: auto;
+  font-weight: 400;
+  color: #d5d7e6;
+  font-size: clamp(18px, 1.48vw, 27px);
+  line-height: 1.63;
+}
+.prose h2 {
+  font-size: 1.82em;
+  color: white;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  margin-block: 1.9em 0.76em;
+}
+.prose p,
+.prose li {
+  margin-top: 1em;
+}
+.prose a {
+  text-decoration: underline;
+}
+.prose ul {
+  list-style: disc;
+  margin: 0 0 2em;
+  padding: 0 0 2em 1.35em;
+  border-bottom: 1px solid var(--line);
+}
+.prose li::marker {
+  color: #979dff;
+}
+.prose .indent {
+  border-left: 1px solid var(--accent);
+  padding-left: 1.5em;
+}
+.field-notes {
+  margin-top: 2.75em;
+  border-block: 1px solid var(--line);
+}
+.field-notes summary {
+  cursor: pointer;
+  font-weight: 500;
+  padding-block: 1em;
+  color: var(--ink);
+}
+.field-notes summary::marker {
+  color: var(--accent);
+}
+.field-notes[open] {
+  padding-bottom: 1.75em;
+}
+.founders {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5vw;
+  margin-bottom: var(--section);
+}
+.founders img {
+  width: 100%;
+  object-fit: cover;
+  object-position: top center;
+  aspect-ratio: 1;
+}
+.founders .micro {
+  color: #afafff;
+  margin-block: 24px 12px;
+}
+.founders h2 {
+  margin-bottom: 18px;
+}
+.contact-location {
+  margin-block: var(--section) 6vw;
+}
+.contact-location p {
+  color: var(--secondary);
+  font-weight: 400;
+  font-size: clamp(18px, 1.55vw, 26px);
+  margin-top: 12px;
+}
+.contact-location .headline {
+  margin-bottom: 32px;
+}
+.contact-location .text-link {
+  margin: 20px 24px 0 0;
+}
+@media (max-width: 760px) {
+  .detail {
+    padding-top: calc(var(--nav-height) + 28px);
+  }
+  .page-heading .display {
+    font-size: clamp(41px, 10.8vw, 68px);
+    margin-top: 20px;
+  }
+  .page-heading .body-text {
+    margin-top: 25px;
+  }
+  .detail::before {
+    height: 86svh;
+    width: 100%;
+    background-size: 150%;
+    background-position: -80% 60%;
+  }
+  .endnote {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .detail-block {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .service-top {
+    display: block;
+  }
+  .service-art {
+    height: min(90vw, 41svh);
+    margin: -23px 0 40px;
+  }
+  .service-directory a {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+  }
+  .service-directory svg {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .service-directory a span:nth-child(2) {
+    grid-column: 1;
+    font-size: 21px;
+  }
+  .story {
+    padding-top: 40px;
+    margin-bottom: 45px;
+  }
+  .story .detail-metric {
+    margin-top: 18px;
+  }
+  .founders {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+  .detail-picture > div {
+    height: 48svh;
+  }
+  .detail-picture {
+    margin-bottom: 50px;
+  }
+  .prose h2 {
+    font-size: 1.55em;
+  }
+  .detail .prose h2:first-child {
+    margin-top: 0;
+  }
+}
